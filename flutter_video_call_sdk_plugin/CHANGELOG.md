@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.1.1 - 2024-12-10
+
+### Added
+- `VIDEO_ROADMAP.md` - Comprehensive 5-week implementation plan for video transmission features
+- Android plugin stub for build compatibility
+- Web platform support for example app
+
+### Changed
+- Updated README to clarify current capabilities (optimization algorithms only)
+- Added clear list of missing features (WebRTC, camera, encoding, signaling, streaming)
+- Improved documentation with important notes about current limitations
+
+### Fixed
+- RangeError in example app when displaying session IDs
+- Substring operations now handle short strings safely
+
+### Documentation
+- Created detailed roadmap for WebRTC integration
+- Added architecture diagrams for future implementation
+- Documented 5-phase development plan with timeline
+
 ## 0.1.0 - 2024-12-10
 
 ### Initial Release

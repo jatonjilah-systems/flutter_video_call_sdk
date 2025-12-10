@@ -1,6 +1,6 @@
 name: flutter_video_call_sdk_plugin
-description: High-performance video call SDK with Kalman filter congestion control, Reed-Solomon FEC, and Rate-Distortion Optimization. Built with Rust for maximum performance.
-version: 0.1.0
+description: High-performance video call optimization algorithms (Kalman filter, Reed-Solomon FEC, RDO). Note - WebRTC integration coming soon.
+version: 0.1.1
 homepage: https://github.com/yourusername/flutter_video_call_sdk_plugin
 repository: https://github.com/yourusername/flutter_video_call_sdk_plugin
 issue_tracker: https://github.com/yourusername/flutter_video_call_sdk_plugin/issues

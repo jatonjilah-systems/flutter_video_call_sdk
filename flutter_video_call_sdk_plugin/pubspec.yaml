@@ -1,0 +1,53 @@
+name: flutter_video_call_sdk_plugin
+description: High-performance video call SDK with Kalman filter congestion control, Reed-Solomon FEC, and Rate-Distortion Optimization. Built with Rust for maximum performance.
+version: 0.1.0
+homepage: https://github.com/yourusername/flutter_video_call_sdk_plugin
+repository: https://github.com/yourusername/flutter_video_call_sdk_plugin
+issue_tracker: https://github.com/yourusername/flutter_video_call_sdk_plugin/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# Platform-specific implementations
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.videocall.flutter_video_call_sdk_plugin
+        pluginClass: FlutterVideoCallSdkPlugin
+      ios:
+        pluginClass: FlutterVideoCallSdkPlugin
+      linux:
+        pluginClass: FlutterVideoCallSdkPlugin
+      macos:
+        pluginClass: FlutterVideoCallSdkPlugin
+      windows:
+        pluginClass: FlutterVideoCallSdkPlugin
+
+# Topics for pub.dev
+topics:
+  - video
+  - webrtc
+  - video-call
+  - rust
+  - fec
+  - congestion-control
+  - optimization
+
+# Screenshots for pub.dev (add these later)
+# screenshots:
+#   - description: 'Session management interface'
+#     path: screenshots/session.png
+#   - description: 'Network statistics display'
+#     path: screenshots/stats.png

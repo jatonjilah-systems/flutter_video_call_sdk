@@ -1,13 +1,26 @@
 # Flutter Video Call SDK Plugin
 
-A high-performance video call SDK for Flutter with advanced optimization algorithms implemented in Rust.
+A high-performance Flutter plugin providing advanced video call optimization algorithms including Kalman filter congestion control, Reed-Solomon Forward Error Correction (FEC), and Rate-Distortion Optimization (RDO).
 
-## Features
+> **⚠️ Important Note:** This plugin currently provides **optimization algorithms only**. It does not yet include WebRTC peer connections, camera access, or actual video transmission. See [VIDEO_ROADMAP.md](VIDEO_ROADMAP.md) for planned features.
 
-🚀 **Advanced Optimization Algorithms:**
-- **Kalman Filter Congestion Control** - Predicts network conditions and adapts bitrate proactively
-- **Reed-Solomon Forward Error Correction** - Recovers lost packets without retransmission delay
-- **Rate-Distortion Optimization** - Maximizes video quality at any bitrate
+## What's Included
+
+✅ **Kalman Filter Congestion Control** - Predicts network conditions and adapts bitrate proactively  
+✅ **Reed-Solomon FEC** - Recovers lost packets without retransmission delay  
+✅ **Rate-Distortion Optimization** - Maximizes video quality at any bitrate  
+✅ **Session Management** - Manages call sessions with network feedback  
+✅ **Statistics Tracking** - Real-time metrics for performance monitoring  
+
+## What's Not Included (Yet)
+
+❌ WebRTC peer connections  
+❌ Camera access/video capture  
+❌ Video encoding/decoding (H.264/VP8/VP9)  
+❌ Signaling server for peer discovery  
+❌ Actual video streaming between peers  
+
+See [VIDEO_ROADMAP.md](VIDEO_ROADMAP.md) for the implementation plan.
 
 ⚡ **High Performance:**
 - Written in Rust for maximum performance

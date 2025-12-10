@@ -59,7 +59,7 @@ class _MyAppState extends State<MyApp> {
         _sessionId = sessionId;
       });
       
-      _addLog('📞 Session created: ${sessionId.substring(0, 8)}...');
+      _addLog('📞 Session created: ${sessionId.length > 8 ? sessionId.substring(0, 8) : sessionId}...');
       await _updateStats();
     } catch (e) {
       _addLog('❌ Failed to create session: $e');
@@ -198,7 +198,7 @@ class _MyAppState extends State<MyApp> {
                             if (_sessionId != null) ...[
                               const SizedBox(height: 8),
                               Text(
-                                'ID: ${_sessionId!.substring(0, 16)}...',
+                                'ID: ${_sessionId!.length > 16 ? _sessionId!.substring(0, 16) + '...' : _sessionId!}',
                                 style: Theme.of(context).textTheme.bodySmall,
                               ),
                             ],
